@@ -1,6 +1,24 @@
 {
- "source": "Tip Ranks via Robinhood get_politician_trades, 25-symbol universe, disclosures 2026-10-24..2026-11-23 only",
+ "source": "Tip Ranks via Robinhood get_politician_trades, 25-symbol universe, disclosures 2026-10-31..2026-11-30 only",
  "trades": [
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "AAPL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-14",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Ed Case",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-16",
+   "disclosure_date": "2026-11-23",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
   {
    "politician_name": "Rep. Ro Khanna",
    "symbol": "AAPL",
@@ -20,11 +38,29 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "AAPL",
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "MSFT",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-07-02",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-14",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -42,7 +78,7 @@
    "symbol": "MSFT",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-04",
-   "disclosure_date": "2026-11-18",
+   "disclosure_date": "2026-11-20",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -65,11 +101,56 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "MSFT",
+   "politician_name": "Sen. Rand Paul",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-11-25",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Sen. Rand Paul",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-11-25",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Sen. Rand Paul",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-07",
+   "disclosure_date": "2026-11-25",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Daniel Meuser",
+   "symbol": "NVDA",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-10-27",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-14",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -78,7 +159,7 @@
    "symbol": "NVDA",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-28",
-   "disclosure_date": "2026-11-18",
+   "disclosure_date": "2026-11-20",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -119,11 +200,20 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "NVDA",
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "AMZN",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-07-02",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "AMZN",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -137,20 +227,20 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "AMZN",
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "GOOGL",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-27",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "AMZN",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-02",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -159,7 +249,7 @@
    "symbol": "GOOGL",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-04",
-   "disclosure_date": "2026-11-18",
+   "disclosure_date": "2026-11-20",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -178,15 +268,6 @@
    "transaction_type": "BUY",
    "transaction_date": "2026-10-28",
    "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "GOOGL",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -227,11 +308,38 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
+   "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "TSLA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "AVGO",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-16",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "AVGO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-02",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -263,6 +371,24 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "JPM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-08-27",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "V",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. David Taylor",
    "symbol": "V",
    "transaction_type": "SELL",
@@ -272,38 +398,20 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. David Taylor",
-   "symbol": "V",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-15",
-   "disclosure_date": "2026-10-30",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "V",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "MA",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Pete Sessions",
+   "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "XOM",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-10-28",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "LLY",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-14",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -312,7 +420,7 @@
    "symbol": "LLY",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-04",
-   "disclosure_date": "2026-11-18",
+   "disclosure_date": "2026-11-20",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -335,11 +443,20 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "COST",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-01-14",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. Michael A. Rulli",
    "symbol": "COST",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-12",
-   "disclosure_date": "2026-11-18",
+   "disclosure_date": "2026-11-20",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -358,24 +475,6 @@
    "transaction_type": "BUY",
    "transaction_date": "2026-10-07",
    "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "COST",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "COST",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-13",
-   "disclosure_date": "2026-10-28",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -407,11 +506,65 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "AMD",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-14",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "BAC",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-08-27",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "BAC",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "BAC",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-08-26",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. Ro Khanna",
    "symbol": "BAC",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-13",
    "disclosure_date": "2026-11-09",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "WMT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-01-21",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "WMT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-08-26",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -434,11 +587,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "WMT",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-10-28",
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "HD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -479,11 +632,20 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "HD",
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "ORCL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "ORCL",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-22",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-09-16",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -497,6 +659,15 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "CRM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. Ro Khanna",
    "symbol": "CRM",
    "transaction_type": "BUY",
@@ -506,11 +677,65 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "KO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "KO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-14",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. Lloyd Doggett",
    "symbol": "KO",
    "transaction_type": "BUY",
    "transaction_date": "2026-10-01",
    "disclosure_date": "2026-11-12",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Robert Onder",
+   "symbol": "PG",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "PG",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-04-29",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "PG",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-17",
+   "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "PG",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-13",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -533,20 +758,20 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
-   "symbol": "PG",
+   "politician_name": "Rep. Robert Onder",
+   "symbol": "DIS",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-08",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-10-29",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Pete Sessions",
+   "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "DIS",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-28",
-   "disclosure_date": "2026-10-28",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   }

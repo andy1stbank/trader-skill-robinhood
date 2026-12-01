@@ -2,20 +2,20 @@
   "start": "2026-11-16",
   "books": {
     "copycat": {
-      "cash": 3.18,
+      "cash": 3.24,
       "positions": {
-        "AAPL": 0.8533079825685552,
+        "AAPL": 0.8743982161900455,
         "AXP": 0.7557252220409327,
-        "GOOGL": 0.6136790111755305,
+        "GOOGL": 0.5886781710935385,
         "KO": 1.5641251029953382,
         "BAC": 2.6045601640918394
       },
       "last_px": {
-        "AAPL": 356.44,
-        "AXP": 315.49,
-        "GOOGL": 285.99,
-        "KO": 96.52,
-        "BAC": 48.84
+        "AAPL": 349.925,
+        "AXP": 314.395,
+        "GOOGL": 297.59,
+        "KO": 94.74,
+        "BAC": 48.94
       },
       "targets": {
         "AAPL": 30.67,
@@ -274,6 +274,26 @@
           "time_in_force": "gfd",
           "date": "2026-11-30",
           "placed": false
+        },
+        {
+          "symbol": "GOOGL",
+          "side": "sell",
+          "dollar_amount": "7.44",
+          "price": 297.59,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-01",
+          "placed": false
+        },
+        {
+          "symbol": "AAPL",
+          "side": "buy",
+          "dollar_amount": "7.38",
+          "price": 349.925,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-01",
+          "placed": false
         }
       ],
       "marks": [
@@ -316,24 +336,27 @@
         {
           "date": "2026-11-30",
           "value": 999.44
+        },
+        {
+          "date": "2026-12-01",
+          "value": 997.65
         }
       ]
     },
     "congress": {
-      "cash": 253.7,
+      "cash": 503.7,
       "positions": {
-        "AVGO": 0.27045943662543437,
-        "CRM": 1.6052287266182,
+        "CRM": 0.7764116005367784,
         "KO": 3.3094940977996767
       },
       "last_px": {
-        "KO": 96.52,
-        "AVGO": 323.65,
-        "CRM": 194.96,
-        "GOOGL": 285.99,
-        "COST": 1086.965,
-        "PG": 172.995,
-        "TSLA": 408.144
+        "KO": 94.74,
+        "AVGO": 334.585,
+        "CRM": 192.455,
+        "GOOGL": 297.59,
+        "COST": 1072.67,
+        "PG": 171.82,
+        "TSLA": 418.8199
       },
       "targets": {
         "COST": 25.0,
@@ -571,6 +594,26 @@
           "time_in_force": "gfd",
           "date": "2026-11-30",
           "placed": false
+        },
+        {
+          "symbol": "AVGO",
+          "side": "sell",
+          "dollar_amount": "90.49",
+          "price": 334.585,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-01",
+          "placed": false
+        },
+        {
+          "symbol": "CRM",
+          "side": "sell",
+          "dollar_amount": "159.51",
+          "price": 192.455,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-01",
+          "placed": false
         }
       ],
       "marks": [
@@ -613,6 +656,10 @@
         {
           "date": "2026-11-30",
           "value": 973.62
+        },
+        {
+          "date": "2026-12-01",
+          "value": 966.67
         }
       ]
     },
@@ -622,7 +669,7 @@
         "SPY": 1.3567595027736614
       },
       "last_px": {
-        "SPY": 731.285
+        "SPY": 733.72
       },
       "targets": {
         "SPY": 100.0
@@ -709,6 +756,10 @@
         {
           "date": "2026-11-30",
           "value": 992.18
+        },
+        {
+          "date": "2026-12-01",
+          "value": 995.48
         }
       ]
     }
@@ -845,6 +896,22 @@
         "PG": 172.995,
         "SPY": 731.285,
         "TSLA": 408.144
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "prices": {
+        "AAPL": 349.925,
+        "AVGO": 334.585,
+        "AXP": 314.395,
+        "BAC": 48.94,
+        "COST": 1072.67,
+        "CRM": 192.455,
+        "GOOGL": 297.59,
+        "KO": 94.74,
+        "PG": 171.82,
+        "SPY": 733.72,
+        "TSLA": 418.8199
       }
     }
   ]

@@ -20,7 +20,7 @@ import sys
 DEFAULTS = {
     "mode": "dry_run",
     "book_usd": 1000.0,          # each strategy's paper budget (your total cap)
-    "daily_cap_usd": 250.0,      # most any one book may trade in a day (buys + sells)
+    "daily_cap_usd": 250.0,      # most any one book may sell, and separately buy, in a day
     "min_trade_usd": 5.0,
     "congress_lookback_days": 30,
     "congress_top_n": 5,
@@ -129,7 +129,7 @@ def step(book, targets, prices, cfg, today):
         if s in book["positions"] or s in targets:
             book["last_px"][s] = p
     total = value(book, prices)
-    room = cfg["daily_cap_usd"]
+    room = cfg["daily_cap_usd"]          # sells may move up to the cap...
     wsum = sum(targets.values()) or 1.0
     want = {s: total * w / wsum for s, w in targets.items() if s in prices}
     have = {s: sh * prices[s] for s, sh in book["positions"].items() if s in prices}
@@ -146,6 +146,8 @@ def step(book, targets, prices, cfg, today):
             book["cash"] = round(book["cash"] + amt, 2)
             room -= amt
             orders.append({"symbol": s, "side": "sell", "dollar_amount": "%.2f" % amt, "price": prices[s]})
+    # ...and buys get their own cap, so a rotation can sell AND rebuy the same day
+    room = cfg["daily_cap_usd"]
     # buys: today's room is shared across every shortfall in proportion, never below zero cash
     gaps = {s: want[s] - have.get(s, 0.0) for s in want if want[s] - have.get(s, 0.0) > 0}
     budget = min(room, book["cash"], sum(gaps.values()))

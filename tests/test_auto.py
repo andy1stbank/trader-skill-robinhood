@@ -62,8 +62,9 @@ class Run(unittest.TestCase):
         with open(self.st) as fh:
             st = json.load(fh)
         for name, b in st["books"].items():
-            spent = sum(float(o["dollar_amount"]) for o in b["orders"])
-            self.assertLessEqual(spent, 250.0 + 1e-6, name)
+            for side in ("buy", "sell"):
+                spent = sum(float(o["dollar_amount"]) for o in b["orders"] if o["side"] == side)
+                self.assertLessEqual(spent, 250.0 + 1e-6, (name, side))
             self.assertTrue(all(o["placed"] is False for o in b["orders"]))
         self.assertEqual(st["books"]["congress"]["targets"], {"NVDA": 100.0})
         code, text, _ = self.run_("run", "--prices", self.p, "--today", "2026-11-13")
@@ -84,6 +85,21 @@ class Run(unittest.TestCase):
         for b in st["books"].values():
             self.assertGreaterEqual(b["cash"], 0)
             self.assertLess(b["cash"], 10)
+
+    def test_rotation_sells_and_rebuys_same_day(self):
+        self.run_("run", "--prices", self.p, "--congress", self.c, "--today", "2026-11-13")
+        with open(self.st) as fh:
+            st = json.load(fh)
+        st["books"]["congress"]["targets"] = {"MSFT": 100.0}
+        with open(self.st, "w") as fh:
+            json.dump(st, fh)
+        with open(self.cfg, "w") as fh:
+            json.dump({"auto": {"strategies": {"congress": {"MSFT": 100.0}}}}, fh)
+        self.run_("run", "--prices", self.p, "--today", "2026-11-16")
+        with open(self.st) as fh:
+            orders = [o for o in json.load(fh)["books"]["congress"]["orders"] if o["date"] == "2026-11-16"]
+        self.assertTrue(any(o["side"] == "sell" for o in orders))
+        self.assertTrue(any(o["side"] == "buy" and o["symbol"] == "MSFT" for o in orders))
 
     def test_live_mode_is_refused(self):
         with open(self.cfg, "w") as fh:

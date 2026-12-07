@@ -1,5 +1,5 @@
 {
- "source": "Tip Ranks via Robinhood get_politician_trades, 25-symbol universe, disclosures 2026-10-31..2026-11-30 only",
+ "source": "Tip Ranks via Robinhood get_politician_trades, 25-symbol universe, disclosures 2026-11-07..2026-12-07 only",
  "trades": [
   {
    "politician_name": "Rep. Harriet M. Hageman",
@@ -29,11 +29,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Sen. Shelley Moore Capito",
-   "symbol": "AAPL",
+   "politician_name": "Rep. William R. Keating",
+   "symbol": "MSFT",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-21",
-   "disclosure_date": "2026-11-04",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-01",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -79,24 +79,6 @@
    "transaction_type": "BUY",
    "transaction_date": "2026-11-04",
    "disclosure_date": "2026-11-20",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Sen. Shelley Moore Capito",
-   "symbol": "MSFT",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-21",
-   "disclosure_date": "2026-11-04",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Sen. Sheldon Whitehouse",
-   "symbol": "MSFT",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-15",
-   "disclosure_date": "2026-11-03",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -182,20 +164,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Maria Elvira Salazar",
-   "symbol": "NVDA",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-23",
-   "disclosure_date": "2026-11-05",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Daniel Meuser",
-   "symbol": "NVDA",
+   "politician_name": "Rep. William R. Keating",
+   "symbol": "AMZN",
    "transaction_type": "SELL",
-   "transaction_date": "2026-09-25",
-   "disclosure_date": "2026-11-05",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-01",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -223,6 +196,15 @@
    "transaction_type": "SELL",
    "transaction_date": "2026-10-02",
    "disclosure_date": "2026-11-09",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. William R. Keating",
+   "symbol": "GOOGL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-01",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -299,15 +281,6 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Sen. Shelley Moore Capito",
-   "symbol": "META",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-21",
-   "disclosure_date": "2026-11-04",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "TSLA",
    "transaction_type": "BUY",
@@ -362,11 +335,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. John McGuire",
-   "symbol": "AVGO",
+   "politician_name": "Rep. William R. Keating",
+   "symbol": "JPM",
    "transaction_type": "SELL",
-   "transaction_date": "2026-09-24",
-   "disclosure_date": "2026-11-02",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-01",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -398,11 +371,38 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. William R. Keating",
+   "symbol": "MA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-01",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. William R. Keating",
+   "symbol": "UNH",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-01",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "XOM",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
    "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Harriet M. Hageman",
+   "symbol": "LLY",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-17",
+   "disclosure_date": "2026-12-03",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -587,6 +587,15 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. David Taylor",
+   "symbol": "HD",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-24",
+   "disclosure_date": "2026-11-29",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "HD",
    "transaction_type": "BUY",
@@ -677,6 +686,15 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "Rep. Debbie Dingell",
+   "symbol": "KO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-23",
+   "disclosure_date": "2026-12-02",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "KO",
    "transaction_type": "SELL",
@@ -700,6 +718,24 @@
    "transaction_type": "BUY",
    "transaction_date": "2026-10-01",
    "disclosure_date": "2026-11-12",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. William R. Keating",
+   "symbol": "PG",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-01",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. David Taylor",
+   "symbol": "PG",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-24",
+   "disclosure_date": "2026-11-29",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -745,15 +781,6 @@
    "transaction_type": "SELL",
    "transaction_date": "2026-11-05",
    "disclosure_date": "2026-11-13",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Maria Elvira Salazar",
-   "symbol": "PG",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-23",
-   "disclosure_date": "2026-11-05",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },

@@ -11,11 +11,11 @@
         "BAC": 2.6045601640918394
       },
       "last_px": {
-        "AAPL": 338.575,
-        "AXP": 304.41,
-        "GOOGL": 263.79,
-        "KO": 94.87,
-        "BAC": 45.58
+        "AAPL": 338.515,
+        "AXP": 304.82,
+        "GOOGL": 273.52,
+        "KO": 93.44,
+        "BAC": 45.2492
       },
       "targets": {
         "AAPL": 30.67,
@@ -392,35 +392,40 @@
         {
           "date": "2026-12-11",
           "value": 951.65
+        },
+        {
+          "date": "2026-12-14",
+          "value": 954.74
         }
       ]
     },
     "congress": {
-      "cash": 8.55,
+      "cash": 9.67,
       "positions": {
-        "COST": 0.17619188001858574,
-        "PG": 0.004603507085952585,
+        "COST": 0.13667717866390594,
+        "PG": 0.7016530481578465,
         "TSLA": 0.5305454804144357,
-        "AAPL": 0.5394467254751534,
-        "AVGO": 0.5781852099253152,
-        "META": 0.28840435448507973
+        "AAPL": 0.5620454286345407,
+        "META": 0.28840435448507973,
+        "NVDA": 0.9458592245926528
       },
       "last_px": {
         "KO": 94.84,
-        "AVGO": 332.42,
+        "AVGO": 361.35,
         "CRM": 193.265,
         "GOOGL": 289.46,
-        "COST": 1058.59,
-        "PG": 174.75,
-        "TSLA": 346.56,
-        "AAPL": 338.575,
-        "META": 670.13
+        "COST": 1039.36,
+        "PG": 172.685,
+        "TSLA": 364.0825,
+        "AAPL": 338.515,
+        "META": 685.2,
+        "NVDA": 127.778
       },
       "targets": {
-        "COST": 20.0,
-        "AAPL": 20.0,
-        "AVGO": 20.0,
         "META": 20.0,
+        "NVDA": 20.0,
+        "AAPL": 20.0,
+        "PG": 20.0,
         "TSLA": 20.0
       },
       "orders": [
@@ -963,6 +968,56 @@
           "time_in_force": "gfd",
           "date": "2026-12-10",
           "placed": false
+        },
+        {
+          "symbol": "AVGO",
+          "side": "sell",
+          "dollar_amount": "208.93",
+          "price": 361.35,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-14",
+          "placed": false
+        },
+        {
+          "symbol": "COST",
+          "side": "sell",
+          "dollar_amount": "41.07",
+          "price": 1039.36,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-14",
+          "placed": false
+        },
+        {
+          "symbol": "NVDA",
+          "side": "buy",
+          "dollar_amount": "120.86",
+          "price": 127.778,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-14",
+          "placed": false
+        },
+        {
+          "symbol": "PG",
+          "side": "buy",
+          "dollar_amount": "120.37",
+          "price": 172.685,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-14",
+          "placed": false
+        },
+        {
+          "symbol": "AAPL",
+          "side": "buy",
+          "dollar_amount": "7.65",
+          "price": 338.515,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-14",
+          "placed": false
         }
       ],
       "marks": [
@@ -1041,6 +1096,10 @@
         {
           "date": "2026-12-11",
           "value": 947.85
+        },
+        {
+          "date": "2026-12-14",
+          "value": 974.79
         }
       ]
     },
@@ -1050,7 +1109,7 @@
         "SPY": 1.3567595027736614
       },
       "last_px": {
-        "SPY": 703.52
+        "SPY": 710.23
       },
       "targets": {
         "SPY": 100.0
@@ -1173,6 +1232,10 @@
         {
           "date": "2026-12-11",
           "value": 954.51
+        },
+        {
+          "date": "2026-12-14",
+          "value": 963.61
         }
       ]
     }
@@ -1448,6 +1511,23 @@
         "PG": 174.75,
         "SPY": 703.52,
         "TSLA": 346.56
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "prices": {
+        "AAPL": 338.515,
+        "AVGO": 361.35,
+        "AXP": 304.82,
+        "BAC": 45.2492,
+        "COST": 1039.36,
+        "GOOGL": 273.52,
+        "KO": 93.44,
+        "META": 685.2,
+        "NVDA": 127.778,
+        "PG": 172.685,
+        "SPY": 710.23,
+        "TSLA": 364.0825
       }
     }
   ]

@@ -1,6 +1,15 @@
 {
- "source": "Tip Ranks via Robinhood get_politician_trades, 25-symbol universe, disclosures 2026-11-07..2026-12-07 only",
+ "source": "Tip Ranks via Robinhood get_politician_trades, 25-symbol universe, disclosures 2026-11-14..2026-12-14 only",
  "trades": [
+  {
+   "politician_name": "Rep. Maria Elvira Salazar",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-12-08",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
   {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "AAPL",
@@ -20,11 +29,20 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "AAPL",
+   "politician_name": "Rep. Maria Elvira Salazar",
+   "symbol": "MSFT",
    "transaction_type": "BUY",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-11-09",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-12-08",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. John McGuire",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-20",
+   "disclosure_date": "2026-12-08",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -79,6 +97,33 @@
    "transaction_type": "BUY",
    "transaction_date": "2026-11-04",
    "disclosure_date": "2026-11-20",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Maria Elvira Salazar",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-10",
+   "disclosure_date": "2026-12-08",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. Maria Elvira Salazar",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-30",
+   "disclosure_date": "2026-12-08",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. John McGuire",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-12",
+   "disclosure_date": "2026-12-08",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -146,20 +191,29 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Gilbert Ray Cisneros, Jr.",
-   "symbol": "NVDA",
+   "politician_name": "Rep. Tony Wied",
+   "symbol": "AMZN",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-20",
-   "disclosure_date": "2026-11-10",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-04",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "NVDA",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-07",
-   "disclosure_date": "2026-11-09",
+   "politician_name": "Rep. Maria Elvira Salazar",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-12-08",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. John McGuire",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-20",
+   "disclosure_date": "2026-12-08",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -187,15 +241,6 @@
    "transaction_type": "SELL",
    "transaction_date": "2026-03-31",
    "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "AMZN",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-11-09",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -236,47 +281,20 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. David Taylor",
-   "symbol": "GOOGL",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-11-03",
-   "disclosure_date": "2026-11-13",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "GOOGL",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-28",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Gilbert Ray Cisneros, Jr.",
+   "politician_name": "Rep. Maria Elvira Salazar",
    "symbol": "META",
    "transaction_type": "BUY",
-   "transaction_date": "2026-10-09",
-   "disclosure_date": "2026-11-10",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-12-08",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ro Khanna",
+   "politician_name": "Rep. Maria Elvira Salazar",
    "symbol": "META",
    "transaction_type": "BUY",
-   "transaction_date": "2026-10-28",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "META",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-11-09",
+   "transaction_date": "2026-11-30",
+   "disclosure_date": "2026-12-08",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -286,6 +304,15 @@
    "transaction_type": "BUY",
    "transaction_date": "2026-03-31",
    "disclosure_date": "2026-11-24",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Rep. John McGuire",
+   "symbol": "AVGO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-12",
+   "disclosure_date": "2026-12-08",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -318,19 +345,10 @@
   },
   {
    "politician_name": "Rep. David Taylor",
-   "symbol": "AVGO",
+   "symbol": "JPM",
    "transaction_type": "BUY",
-   "transaction_date": "2026-11-05",
-   "disclosure_date": "2026-11-13",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "AVGO",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-13",
-   "disclosure_date": "2026-11-09",
+   "transaction_date": "2026-12-09",
+   "disclosure_date": "2026-12-10",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -358,15 +376,6 @@
    "transaction_type": "SELL",
    "transaction_date": "2026-04-29",
    "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. David Taylor",
-   "symbol": "V",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-03",
-   "disclosure_date": "2026-11-13",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -425,24 +434,6 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. David Taylor",
-   "symbol": "LLY",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-03",
-   "disclosure_date": "2026-11-13",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Gilbert Ray Cisneros, Jr.",
-   "symbol": "LLY",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-20",
-   "disclosure_date": "2026-11-10",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "COST",
    "transaction_type": "BUY",
@@ -461,24 +452,6 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "COST",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-12",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "COST",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-07",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
    "politician_name": "Rep. Byron Donalds",
    "symbol": "NFLX",
    "transaction_type": "SELL",
@@ -488,20 +461,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "NFLX",
+   "politician_name": "Rep. Tony Wied",
+   "symbol": "AMD",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-07",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "NFLX",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-21",
-   "disclosure_date": "2026-11-09",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-04",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -542,15 +506,6 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "BAC",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-13",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "WMT",
    "transaction_type": "SELL",
@@ -565,24 +520,6 @@
    "transaction_type": "SELL",
    "transaction_date": "2026-08-26",
    "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "WMT",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-07",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "WMT",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-13",
-   "disclosure_date": "2026-11-09",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -605,42 +542,6 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. David Taylor",
-   "symbol": "HD",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-05",
-   "disclosure_date": "2026-11-13",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Gilbert Ray Cisneros, Jr.",
-   "symbol": "HD",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-06",
-   "disclosure_date": "2026-11-10",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "HD",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-07",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "HD",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-13",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "ORCL",
    "transaction_type": "BUY",
@@ -659,29 +560,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "ORCL",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-13",
-   "disclosure_date": "2026-11-09",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
    "politician_name": "Rep. Harriet M. Hageman",
    "symbol": "CRM",
    "transaction_type": "SELL",
    "transaction_date": "2026-03-31",
    "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Ro Khanna",
-   "symbol": "CRM",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-10-13",
-   "disclosure_date": "2026-11-09",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -714,10 +597,10 @@
   },
   {
    "politician_name": "Rep. Lloyd Doggett",
-   "symbol": "KO",
+   "symbol": "PG",
    "transaction_type": "BUY",
-   "transaction_date": "2026-10-01",
-   "disclosure_date": "2026-11-12",
+   "transaction_date": "2026-11-16",
+   "disclosure_date": "2026-12-04",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -772,15 +655,6 @@
    "transaction_type": "BUY",
    "transaction_date": "2026-02-13",
    "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. David Taylor",
-   "symbol": "PG",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-05",
-   "disclosure_date": "2026-11-13",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },

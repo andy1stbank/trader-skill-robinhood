@@ -2,20 +2,20 @@
   "start": "2026-11-16",
   "books": {
     "copycat": {
-      "cash": 3.69,
+      "cash": 9.49,
       "positions": {
         "AAPL": 0.8566334501164852,
         "AXP": 0.7557252220409327,
         "GOOGL": 0.6094629766839345,
-        "KO": 1.5641251029953382,
+        "KO": 1.5022551365971304,
         "BAC": 2.6045601640918394
       },
       "last_px": {
-        "AAPL": 338.515,
-        "AXP": 304.82,
-        "GOOGL": 273.52,
-        "KO": 93.44,
-        "BAC": 45.2492
+        "AAPL": 329.65,
+        "AXP": 294.535,
+        "GOOGL": 265.91,
+        "KO": 93.745,
+        "BAC": 44.015
       },
       "targets": {
         "AAPL": 30.67,
@@ -314,6 +314,16 @@
           "time_in_force": "gfd",
           "date": "2026-12-10",
           "placed": false
+        },
+        {
+          "symbol": "KO",
+          "side": "sell",
+          "dollar_amount": "5.80",
+          "price": 93.745,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-15",
+          "placed": false
         }
       ],
       "marks": [
@@ -396,30 +406,33 @@
         {
           "date": "2026-12-14",
           "value": 954.74
+        },
+        {
+          "date": "2026-12-15",
+          "value": 932.0
         }
       ]
     },
     "congress": {
-      "cash": 9.67,
+      "cash": 0.0,
       "positions": {
-        "COST": 0.13667717866390594,
-        "PG": 0.7016530481578465,
-        "TSLA": 0.5305454804144357,
-        "AAPL": 0.5620454286345407,
+        "PG": 1.113103518486496,
+        "TSLA": 0.5160367711512036,
+        "AAPL": 0.5815509648092714,
         "META": 0.28840435448507973,
-        "NVDA": 0.9458592245926528
+        "NVDA": 1.599785620319933
       },
       "last_px": {
         "KO": 94.84,
         "AVGO": 361.35,
         "CRM": 193.265,
         "GOOGL": 289.46,
-        "COST": 1039.36,
-        "PG": 172.685,
-        "TSLA": 364.0825,
-        "AAPL": 338.515,
-        "META": 685.2,
-        "NVDA": 127.778
+        "COST": 1028.6,
+        "PG": 172.22,
+        "TSLA": 371.501,
+        "AAPL": 329.65,
+        "META": 664.83,
+        "NVDA": 119.83
       },
       "targets": {
         "META": 20.0,
@@ -1018,6 +1031,56 @@
           "time_in_force": "gfd",
           "date": "2026-12-14",
           "placed": false
+        },
+        {
+          "symbol": "COST",
+          "side": "sell",
+          "dollar_amount": "140.59",
+          "price": 1028.6,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-15",
+          "placed": false
+        },
+        {
+          "symbol": "TSLA",
+          "side": "sell",
+          "dollar_amount": "5.39",
+          "price": 371.501,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-15",
+          "placed": false
+        },
+        {
+          "symbol": "NVDA",
+          "side": "buy",
+          "dollar_amount": "78.36",
+          "price": 119.83,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-15",
+          "placed": false
+        },
+        {
+          "symbol": "PG",
+          "side": "buy",
+          "dollar_amount": "70.86",
+          "price": 172.22,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-15",
+          "placed": false
+        },
+        {
+          "symbol": "AAPL",
+          "side": "buy",
+          "dollar_amount": "6.43",
+          "price": 329.65,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-15",
+          "placed": false
         }
       ],
       "marks": [
@@ -1100,6 +1163,10 @@
         {
           "date": "2026-12-14",
           "value": 974.79
+        },
+        {
+          "date": "2026-12-15",
+          "value": 958.56
         }
       ]
     },
@@ -1109,7 +1176,7 @@
         "SPY": 1.3567595027736614
       },
       "last_px": {
-        "SPY": 710.23
+        "SPY": 694.06
       },
       "targets": {
         "SPY": 100.0
@@ -1236,6 +1303,10 @@
         {
           "date": "2026-12-14",
           "value": 963.61
+        },
+        {
+          "date": "2026-12-15",
+          "value": 941.67
         }
       ]
     }
@@ -1528,6 +1599,22 @@
         "PG": 172.685,
         "SPY": 710.23,
         "TSLA": 364.0825
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "prices": {
+        "AAPL": 329.65,
+        "AXP": 294.535,
+        "BAC": 44.015,
+        "COST": 1028.6,
+        "GOOGL": 265.91,
+        "KO": 93.745,
+        "META": 664.83,
+        "NVDA": 119.83,
+        "PG": 172.22,
+        "SPY": 694.06,
+        "TSLA": 371.501
       }
     }
   ]

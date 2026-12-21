@@ -1,8 +1,9 @@
 {
- "source": "Tip Ranks via Robinhood get_politician_trades, 25-symbol universe, disclosures 2026-11-14..2026-12-14 only",
+ "as_of": "2026-12-21",
+ "note": "disclosures 2026-11-21..2026-12-21 from Robinhood get_politician_trades (Tip Ranks)",
  "trades": [
   {
-   "politician_name": "Rep. Maria Elvira Salazar",
+   "politician_name": "Salazar",
    "symbol": "AAPL",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-05",
@@ -11,7 +12,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "AAPL",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
@@ -20,7 +21,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Ed Case",
+   "politician_name": "Case",
    "symbol": "AAPL",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-16",
@@ -29,7 +30,25 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Maria Elvira Salazar",
+   "politician_name": "Gottheimer",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-11",
+   "disclosure_date": "2026-12-15",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Gottheimer",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-11",
+   "disclosure_date": "2026-12-15",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Salazar",
    "symbol": "MSFT",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-05",
@@ -38,7 +57,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. John McGuire",
+   "politician_name": "McGuire",
    "symbol": "MSFT",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-20",
@@ -47,7 +66,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. William R. Keating",
+   "politician_name": "Keating",
    "symbol": "MSFT",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
@@ -56,7 +75,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "MSFT",
    "transaction_type": "BUY",
    "transaction_date": "2026-04-29",
@@ -65,7 +84,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "MSFT",
    "transaction_type": "SELL",
    "transaction_date": "2026-07-02",
@@ -74,7 +93,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "MSFT",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
@@ -83,25 +102,34 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Thomas H. Kean, Jr.",
-   "symbol": "MSFT",
+   "politician_name": "Cisneros",
+   "symbol": "NVDA",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-27",
-   "disclosure_date": "2026-11-19",
+   "transaction_date": "2026-11-13",
+   "disclosure_date": "2026-12-15",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Michael A. Rulli",
-   "symbol": "MSFT",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-11-04",
-   "disclosure_date": "2026-11-20",
+   "politician_name": "Jackson",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-02",
+   "disclosure_date": "2026-12-14",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Maria Elvira Salazar",
+   "politician_name": "Khanna",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Salazar",
    "symbol": "NVDA",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-10",
@@ -110,7 +138,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Maria Elvira Salazar",
+   "politician_name": "Salazar",
    "symbol": "NVDA",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-30",
@@ -119,7 +147,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. John McGuire",
+   "politician_name": "McGuire",
    "symbol": "NVDA",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-12",
@@ -128,7 +156,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Sen. Rand Paul",
+   "politician_name": "Paul",
    "symbol": "NVDA",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-09",
@@ -137,7 +165,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Sen. Rand Paul",
+   "politician_name": "Paul",
    "symbol": "NVDA",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-05",
@@ -146,7 +174,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Sen. Rand Paul",
+   "politician_name": "Paul",
    "symbol": "NVDA",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-07",
@@ -155,7 +183,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Daniel Meuser",
+   "politician_name": "Meuser",
    "symbol": "NVDA",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-27",
@@ -164,7 +192,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "NVDA",
    "transaction_type": "BUY",
    "transaction_date": "2026-04-29",
@@ -173,7 +201,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "NVDA",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
@@ -182,16 +210,16 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Michael A. Rulli",
-   "symbol": "NVDA",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-28",
-   "disclosure_date": "2026-11-20",
+   "politician_name": "Khanna",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-10",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Tony Wied",
+   "politician_name": "Wied",
    "symbol": "AMZN",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-09",
@@ -200,7 +228,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Maria Elvira Salazar",
+   "politician_name": "Salazar",
    "symbol": "AMZN",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-05",
@@ -209,7 +237,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. John McGuire",
+   "politician_name": "McGuire",
    "symbol": "AMZN",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-20",
@@ -218,7 +246,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. William R. Keating",
+   "politician_name": "Keating",
    "symbol": "AMZN",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
@@ -227,7 +255,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "AMZN",
    "transaction_type": "SELL",
    "transaction_date": "2026-07-02",
@@ -236,7 +264,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "AMZN",
    "transaction_type": "SELL",
    "transaction_date": "2026-03-31",
@@ -245,7 +273,34 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. William R. Keating",
+   "politician_name": "Meng",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-20",
+   "disclosure_date": "2026-12-16",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Keating",
    "symbol": "GOOGL",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
@@ -254,7 +309,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "GOOGL",
    "transaction_type": "SELL",
    "transaction_date": "2026-04-29",
@@ -263,7 +318,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "GOOGL",
    "transaction_type": "BUY",
    "transaction_date": "2026-07-02",
@@ -272,16 +327,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Michael A. Rulli",
-   "symbol": "GOOGL",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-04",
-   "disclosure_date": "2026-11-20",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Maria Elvira Salazar",
+   "politician_name": "Salazar",
    "symbol": "META",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-05",
@@ -290,7 +336,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Maria Elvira Salazar",
+   "politician_name": "Salazar",
    "symbol": "META",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-30",
@@ -299,7 +345,25 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Cisneros",
+   "symbol": "TSLA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-20",
+   "disclosure_date": "2026-12-15",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "TSLA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hageman",
    "symbol": "TSLA",
    "transaction_type": "BUY",
    "transaction_date": "2026-03-31",
@@ -308,7 +372,43 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. John McGuire",
+   "politician_name": "Khanna",
+   "symbol": "AVGO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-10",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "AVGO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-02",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McGuire",
    "symbol": "AVGO",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-12",
@@ -317,7 +417,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "AVGO",
    "transaction_type": "SELL",
    "transaction_date": "2026-04-29",
@@ -326,7 +426,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "AVGO",
    "transaction_type": "SELL",
    "transaction_date": "2026-09-16",
@@ -335,7 +435,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "AVGO",
    "transaction_type": "BUY",
    "transaction_date": "2026-07-02",
@@ -344,7 +444,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. David Taylor",
+   "politician_name": "Taylor",
    "symbol": "JPM",
    "transaction_type": "BUY",
    "transaction_date": "2026-12-09",
@@ -353,7 +453,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. William R. Keating",
+   "politician_name": "Keating",
    "symbol": "JPM",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
@@ -362,7 +462,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "JPM",
    "transaction_type": "SELL",
    "transaction_date": "2026-08-27",
@@ -371,7 +471,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "V",
    "transaction_type": "SELL",
    "transaction_date": "2026-04-29",
@@ -380,7 +480,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. William R. Keating",
+   "politician_name": "Keating",
    "symbol": "MA",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
@@ -389,7 +489,16 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. William R. Keating",
+   "politician_name": "Khanna",
+   "symbol": "UNH",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-23",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Keating",
    "symbol": "UNH",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
@@ -398,7 +507,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "XOM",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
@@ -407,7 +516,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "LLY",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-17",
@@ -416,7 +525,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "LLY",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
@@ -425,16 +534,16 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Michael A. Rulli",
-   "symbol": "LLY",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-04",
-   "disclosure_date": "2026-11-20",
+   "politician_name": "Cisneros",
+   "symbol": "COST",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-15",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "COST",
    "transaction_type": "BUY",
    "transaction_date": "2026-01-14",
@@ -443,25 +552,97 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Michael A. Rulli",
-   "symbol": "COST",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-12",
-   "disclosure_date": "2026-11-20",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Rep. Byron Donalds",
+   "politician_name": "Khanna",
    "symbol": "NFLX",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-02",
-   "disclosure_date": "2026-11-16",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-19",
+   "disclosure_date": "2026-12-10",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Tony Wied",
+   "politician_name": "Khanna",
+   "symbol": "NFLX",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-11",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "NFLX",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-23",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "NFLX",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-04",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "NFLX",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-03",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "NFLX",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-02",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Cisneros",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-20",
+   "disclosure_date": "2026-12-15",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-10",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-20",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Wied",
    "symbol": "AMD",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-09",
@@ -470,7 +651,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "AMD",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
@@ -479,7 +660,25 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Khanna",
+   "symbol": "BAC",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "BAC",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-10",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hageman",
    "symbol": "BAC",
    "transaction_type": "SELL",
    "transaction_date": "2026-08-27",
@@ -488,7 +687,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "BAC",
    "transaction_type": "SELL",
    "transaction_date": "2026-04-29",
@@ -497,7 +696,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "BAC",
    "transaction_type": "SELL",
    "transaction_date": "2026-08-26",
@@ -506,7 +705,25 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Khanna",
+   "symbol": "WMT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "WMT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hageman",
    "symbol": "WMT",
    "transaction_type": "SELL",
    "transaction_date": "2026-01-21",
@@ -515,7 +732,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "WMT",
    "transaction_type": "SELL",
    "transaction_date": "2026-08-26",
@@ -524,7 +741,16 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. David Taylor",
+   "politician_name": "Khanna",
+   "symbol": "HD",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-02",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Taylor",
    "symbol": "HD",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-24",
@@ -533,7 +759,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "HD",
    "transaction_type": "BUY",
    "transaction_date": "2026-04-29",
@@ -542,7 +768,34 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Khanna",
+   "symbol": "ORCL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "ORCL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-02",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Khanna",
+   "symbol": "ORCL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-10",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hageman",
    "symbol": "ORCL",
    "transaction_type": "BUY",
    "transaction_date": "2026-04-29",
@@ -551,7 +804,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "ORCL",
    "transaction_type": "SELL",
    "transaction_date": "2026-09-16",
@@ -560,7 +813,16 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Khanna",
+   "symbol": "CRM",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-10",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hageman",
    "symbol": "CRM",
    "transaction_type": "SELL",
    "transaction_date": "2026-03-31",
@@ -569,7 +831,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Debbie Dingell",
+   "politician_name": "Dingell",
    "symbol": "KO",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-23",
@@ -578,7 +840,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "KO",
    "transaction_type": "SELL",
    "transaction_date": "2026-03-31",
@@ -587,7 +849,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "KO",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-14",
@@ -596,7 +858,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Lloyd Doggett",
+   "politician_name": "Doggett",
    "symbol": "PG",
    "transaction_type": "BUY",
    "transaction_date": "2026-11-16",
@@ -605,7 +867,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. William R. Keating",
+   "politician_name": "Keating",
    "symbol": "PG",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
@@ -614,7 +876,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. David Taylor",
+   "politician_name": "Taylor",
    "symbol": "PG",
    "transaction_type": "SELL",
    "transaction_date": "2026-11-24",
@@ -623,7 +885,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Robert Onder",
+   "politician_name": "Onder",
    "symbol": "PG",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-29",
@@ -632,7 +894,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "PG",
    "transaction_type": "BUY",
    "transaction_date": "2026-04-29",
@@ -641,7 +903,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "PG",
    "transaction_type": "BUY",
    "transaction_date": "2026-02-17",
@@ -650,7 +912,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "PG",
    "transaction_type": "BUY",
    "transaction_date": "2026-02-13",
@@ -659,7 +921,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Robert Onder",
+   "politician_name": "Onder",
    "symbol": "DIS",
    "transaction_type": "SELL",
    "transaction_date": "2026-10-29",
@@ -668,7 +930,7 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Rep. Harriet M. Hageman",
+   "politician_name": "Hageman",
    "symbol": "DIS",
    "transaction_type": "SELL",
    "transaction_date": "2026-03-31",

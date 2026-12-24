@@ -11,11 +11,11 @@
         "BAC": 2.6045601640918394
       },
       "last_px": {
-        "AAPL": 341.5084,
-        "AXP": 301.09,
-        "GOOGL": 288.49,
-        "KO": 93.64,
-        "BAC": 46.61
+        "AAPL": 344.73,
+        "AXP": 305.875,
+        "GOOGL": 292.1655,
+        "KO": 93.96,
+        "BAC": 47.195
       },
       "targets": {
         "AAPL": 30.67,
@@ -464,32 +464,35 @@
         {
           "date": "2026-12-23",
           "value": 968.02
+        },
+        {
+          "date": "2026-12-24",
+          "value": 978.6
         }
       ]
     },
     "congress": {
-      "cash": 2.66,
+      "cash": 0.54,
       "positions": {
-        "TSLA": 0.16929749571529762,
         "META": 0.2795917831664936,
-        "NFLX": 2.9299153794350685,
-        "AMD": 0.3929439306152931,
-        "COST": 0.17901342785563557,
-        "GOOGL": 0.6491814596894876
+        "NFLX": 3.1823098319674417,
+        "AMD": 0.4238682935019752,
+        "COST": 0.19760772205276933,
+        "GOOGL": 0.7107561493773529
       },
       "last_px": {
         "KO": 94.84,
         "AVGO": 361.35,
         "CRM": 193.265,
-        "GOOGL": 288.49,
-        "COST": 1048.23,
+        "GOOGL": 292.1655,
+        "COST": 1050.86,
         "PG": 175.1636,
-        "TSLA": 386.8036,
+        "TSLA": 395.95,
         "AAPL": 340.82,
-        "META": 729.0,
+        "META": 740.7605,
         "NVDA": 135.3302,
-        "NFLX": 64.09,
-        "AMD": 477.36
+        "NFLX": 65.255,
+        "AMD": 489.905
       },
       "targets": {
         "NFLX": 20.0,
@@ -1358,6 +1361,56 @@
           "time_in_force": "gfd",
           "date": "2026-12-23",
           "placed": false
+        },
+        {
+          "symbol": "TSLA",
+          "side": "sell",
+          "dollar_amount": "67.03",
+          "price": 395.95,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-24",
+          "placed": false
+        },
+        {
+          "symbol": "COST",
+          "side": "buy",
+          "dollar_amount": "19.54",
+          "price": 1050.86,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-24",
+          "placed": false
+        },
+        {
+          "symbol": "GOOGL",
+          "side": "buy",
+          "dollar_amount": "17.99",
+          "price": 292.1655,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-24",
+          "placed": false
+        },
+        {
+          "symbol": "NFLX",
+          "side": "buy",
+          "dollar_amount": "16.47",
+          "price": 65.255,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-24",
+          "placed": false
+        },
+        {
+          "symbol": "AMD",
+          "side": "buy",
+          "dollar_amount": "15.15",
+          "price": 489.905,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-24",
+          "placed": false
         }
       ],
       "marks": [
@@ -1468,6 +1521,10 @@
         {
           "date": "2026-12-23",
           "value": 1022.25
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1038.28
         }
       ]
     },
@@ -1477,7 +1534,7 @@
         "SPY": 1.3567595027736614
       },
       "last_px": {
-        "SPY": 729.6602
+        "SPY": 739.92
       },
       "targets": {
         "SPY": 100.0
@@ -1632,6 +1689,10 @@
         {
           "date": "2026-12-23",
           "value": 989.97
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1003.89
         }
       ]
     }
@@ -2038,6 +2099,22 @@
         "PG": 175.1636,
         "SPY": 729.6602,
         "TSLA": 386.8036
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "prices": {
+        "AAPL": 344.73,
+        "AMD": 489.905,
+        "AXP": 305.875,
+        "BAC": 47.195,
+        "COST": 1050.86,
+        "GOOGL": 292.1655,
+        "KO": 93.96,
+        "META": 740.7605,
+        "NFLX": 65.255,
+        "SPY": 739.92,
+        "TSLA": 395.95
       }
     }
   ]

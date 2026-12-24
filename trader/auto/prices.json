@@ -1,1 +1,1 @@
-{"as_of": "2026-12-23T15:15:47Z", "source": "Robinhood get_equity_quotes last_trade_price", "prices": {"SPY": 729.6602, "AAPL": 341.5084, "AXP": 301.09, "GOOGL": 288.49, "KO": 93.64, "BAC": 46.61, "AMD": 477.36, "COST": 1048.23, "META": 729.0, "NFLX": 64.09, "PG": 175.1636, "TSLA": 386.8036}}
+{"as_of": "2026-12-24T15:15:45Z", "source": "Robinhood get_equity_quotes last_trade_price", "prices": {"SPY": 739.92, "AAPL": 344.73, "AXP": 305.875, "GOOGL": 292.1655, "KO": 93.96, "BAC": 47.195, "AMD": 489.905, "COST": 1050.86, "META": 740.7605, "NFLX": 65.255, "TSLA": 395.95}}

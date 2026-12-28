@@ -1,7 +1,106 @@
 {
- "as_of": "2026-12-21",
- "note": "disclosures 2026-11-21..2026-12-21 from Robinhood get_politician_trades (Tip Ranks)",
+ "as_of": "2026-12-28",
+ "note": "disclosures 2026-11-28..2026-12-28 from Robinhood get_politician_trades (Tip Ranks)",
  "trades": [
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-08-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-07",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-21",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AAPL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Boozman",
+   "symbol": "AAPL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-10",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Newhouse",
+   "symbol": "AAPL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-11",
+   "disclosure_date": "2026-12-18",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
   {
    "politician_name": "Salazar",
    "symbol": "AAPL",
@@ -12,20 +111,119 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "AAPL",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-11-24",
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-05",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Case",
-   "symbol": "AAPL",
+   "politician_name": "McBath",
+   "symbol": "MSFT",
    "transaction_type": "BUY",
-   "transaction_date": "2026-11-16",
-   "disclosure_date": "2026-11-23",
+   "transaction_date": "2026-10-20",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-22",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-07",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-06-22",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-04-24",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-15",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Boozman",
+   "symbol": "MSFT",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-10",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -75,29 +273,173 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "MSFT",
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-04-24",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-27",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2025-12-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
    "transaction_type": "BUY",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-11-12",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "MSFT",
+   "politician_name": "McBath",
+   "symbol": "NVDA",
    "transaction_type": "SELL",
-   "transaction_date": "2026-07-02",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-11-25",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "MSFT",
+   "politician_name": "McBath",
+   "symbol": "NVDA",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-09-04",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-04-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-10-20",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-23",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-08-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Evans",
+   "symbol": "NVDA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-11",
+   "disclosure_date": "2026-12-23",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Boozman",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-19",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Newhouse",
+   "symbol": "NVDA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-12-11",
+   "disclosure_date": "2026-12-18",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -156,56 +498,119 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Paul",
-   "symbol": "NVDA",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-11-09",
-   "disclosure_date": "2026-11-25",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Paul",
-   "symbol": "NVDA",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-11-05",
-   "disclosure_date": "2026-11-25",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Paul",
-   "symbol": "NVDA",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-11-07",
-   "disclosure_date": "2026-11-25",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Meuser",
-   "symbol": "NVDA",
+   "politician_name": "McBath",
+   "symbol": "AMZN",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-27",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-09-09",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "NVDA",
+   "politician_name": "McBath",
+   "symbol": "AMZN",
    "transaction_type": "BUY",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "NVDA",
+   "politician_name": "McBath",
+   "symbol": "AMZN",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-10-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-03-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-07",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-27",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-04",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMZN",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-01-26",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -255,20 +660,83 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "AMZN",
+   "politician_name": "McBath",
+   "symbol": "GOOGL",
    "transaction_type": "SELL",
-   "transaction_date": "2026-07-02",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-07-07",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "AMZN",
+   "politician_name": "McBath",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-27",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "GOOGL",
    "transaction_type": "SELL",
-   "transaction_date": "2026-03-31",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "GOOGL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "GOOGL",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-16",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-02",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Boozman",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Moskowitz",
+   "symbol": "GOOGL",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-21",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -309,20 +777,128 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "GOOGL",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-22",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "GOOGL",
+   "politician_name": "McBath",
+   "symbol": "META",
    "transaction_type": "BUY",
-   "transaction_date": "2026-07-02",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-09-21",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-10-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-08-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-09-23",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-04",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-27",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-09-16",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "META",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-06-22",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -345,6 +921,42 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "McBath",
+   "symbol": "TSLA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-10-20",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "TSLA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "TSLA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-08-20",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "TSLA",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Cisneros",
    "symbol": "TSLA",
    "transaction_type": "BUY",
@@ -363,11 +975,101 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "TSLA",
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-01-08",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
    "transaction_type": "BUY",
-   "transaction_date": "2026-03-31",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-06-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2025-12-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-04",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AVGO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Moskowitz",
+   "symbol": "AVGO",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-21",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Newhouse",
+   "symbol": "AVGO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-12-11",
+   "disclosure_date": "2026-12-18",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -417,29 +1119,101 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "AVGO",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-04-07",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "AVGO",
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-09-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-03-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-01-26",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-02-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-02-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "JPM",
    "transaction_type": "SELL",
    "transaction_date": "2026-09-16",
-   "disclosure_date": "2026-11-24",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "AVGO",
+   "politician_name": "McBath",
+   "symbol": "JPM",
    "transaction_type": "BUY",
-   "transaction_date": "2026-07-02",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-10-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-06-09",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "JPM",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-04-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern",
+   "symbol": "JPM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-15",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -462,20 +1236,38 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "JPM",
+   "politician_name": "McBath",
+   "symbol": "V",
    "transaction_type": "SELL",
-   "transaction_date": "2026-08-27",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
+   "politician_name": "Hern",
    "symbol": "V",
    "transaction_type": "SELL",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-12-17",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern",
+   "symbol": "V",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Boozman",
+   "symbol": "MA",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -485,6 +1277,60 @@
    "transaction_type": "SELL",
    "transaction_date": "2026-11-06",
    "disclosure_date": "2026-12-01",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "UNH",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "UNH",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-27",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "UNH",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "UNH",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "UNH",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Moskowitz",
+   "symbol": "UNH",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-21",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -507,11 +1353,137 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
+   "politician_name": "McBath",
    "symbol": "XOM",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-03-23",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-02-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-25",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-07-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-07-07",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-04-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-20",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-02-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-17",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern (2)",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-17",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern",
+   "symbol": "XOM",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-15",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "LLY",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-08-11",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "LLY",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-09-23",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "LLY",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "LLY",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -525,11 +1497,56 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "LLY",
+   "politician_name": "McBath",
+   "symbol": "COST",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "COST",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-09-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "COST",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "COST",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-10-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern",
+   "symbol": "COST",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-12-17",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Boozman",
+   "symbol": "COST",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-05",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -543,11 +1560,56 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "COST",
+   "politician_name": "McBath",
+   "symbol": "NFLX",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NFLX",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NFLX",
    "transaction_type": "BUY",
-   "transaction_date": "2026-01-14",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-02-19",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NFLX",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-07-31",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "NFLX",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-06-22",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Kustoff",
+   "symbol": "NFLX",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-27",
+   "disclosure_date": "2026-12-16",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -606,6 +1668,123 @@
    "source": "Tip Ranks"
   },
   {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-09-16",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-02-27",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-10-20",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-03-02",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-30",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-01-26",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-08-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-22",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-25",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Newhouse",
+   "symbol": "AMD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-12-11",
+   "disclosure_date": "2026-12-18",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
    "politician_name": "Cisneros",
    "symbol": "AMD",
    "transaction_type": "BUY",
@@ -651,11 +1830,38 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "AMD",
+   "politician_name": "McBath",
+   "symbol": "BAC",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-10-05",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "BAC",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-10-20",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "BAC",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "BAC",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-02-05",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -678,29 +1884,29 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "BAC",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-08-27",
-   "disclosure_date": "2026-11-24",
+   "politician_name": "McBath",
+   "symbol": "WMT",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-07-07",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "BAC",
+   "politician_name": "Hern",
+   "symbol": "WMT",
    "transaction_type": "SELL",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-11-30",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "BAC",
+   "politician_name": "Hern",
+   "symbol": "WMT",
    "transaction_type": "SELL",
-   "transaction_date": "2026-08-26",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-12-17",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -723,20 +1929,38 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "WMT",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-01-21",
-   "disclosure_date": "2026-11-24",
+   "politician_name": "McBath",
+   "symbol": "HD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-06-09",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "WMT",
+   "politician_name": "McBath",
+   "symbol": "HD",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Hern",
+   "symbol": "HD",
    "transaction_type": "SELL",
-   "transaction_date": "2026-08-26",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-11-27",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Kustoff",
+   "symbol": "HD",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-27",
+   "disclosure_date": "2026-12-16",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -746,24 +1970,6 @@
    "transaction_type": "SELL",
    "transaction_date": "2026-11-02",
    "disclosure_date": "2026-12-10",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Taylor",
-   "symbol": "HD",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-24",
-   "disclosure_date": "2026-11-29",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Hageman",
-   "symbol": "HD",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -795,20 +2001,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "ORCL",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Hageman",
-   "symbol": "ORCL",
+   "politician_name": "Moskowitz",
+   "symbol": "CRM",
    "transaction_type": "SELL",
-   "transaction_date": "2026-09-16",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-11-06",
+   "disclosure_date": "2026-12-21",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -822,11 +2019,29 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "CRM",
+   "politician_name": "Hern",
+   "symbol": "KO",
    "transaction_type": "SELL",
-   "transaction_date": "2026-03-31",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-12-17",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Moskowitz",
+   "symbol": "KO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-20",
+   "disclosure_date": "2026-12-21",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "Moskowitz",
+   "symbol": "KO",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-27",
+   "disclosure_date": "2026-12-21",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -840,20 +2055,11 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
-   "symbol": "KO",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-03-31",
-   "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Hageman",
-   "symbol": "KO",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-14",
-   "disclosure_date": "2026-11-24",
+   "politician_name": "McBath",
+   "symbol": "PG",
+   "transaction_type": "BUY",
+   "transaction_date": "2026-11-25",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
@@ -876,65 +2082,38 @@
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Taylor",
-   "symbol": "PG",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-11-24",
-   "disclosure_date": "2026-11-29",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Onder",
-   "symbol": "PG",
-   "transaction_type": "SELL",
-   "transaction_date": "2026-10-29",
-   "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Hageman",
-   "symbol": "PG",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-04-29",
-   "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Hageman",
-   "symbol": "PG",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-02-17",
-   "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Hageman",
-   "symbol": "PG",
-   "transaction_type": "BUY",
-   "transaction_date": "2026-02-13",
-   "disclosure_date": "2026-11-24",
-   "asset_type": "EQUITY",
-   "source": "Tip Ranks"
-  },
-  {
-   "politician_name": "Onder",
+   "politician_name": "McBath",
    "symbol": "DIS",
    "transaction_type": "SELL",
-   "transaction_date": "2026-10-29",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-07-31",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   },
   {
-   "politician_name": "Hageman",
+   "politician_name": "McBath",
    "symbol": "DIS",
    "transaction_type": "SELL",
-   "transaction_date": "2026-03-31",
-   "disclosure_date": "2026-11-24",
+   "transaction_date": "2026-05-14",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "DIS",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-11-12",
+   "disclosure_date": "2026-12-22",
+   "asset_type": "EQUITY",
+   "source": "Tip Ranks"
+  },
+  {
+   "politician_name": "McBath",
+   "symbol": "DIS",
+   "transaction_type": "SELL",
+   "transaction_date": "2026-01-08",
+   "disclosure_date": "2026-12-22",
    "asset_type": "EQUITY",
    "source": "Tip Ranks"
   }

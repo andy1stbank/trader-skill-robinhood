@@ -11,11 +11,11 @@
         "BAC": 2.6045601640918394
       },
       "last_px": {
-        "AAPL": 344.73,
-        "AXP": 305.875,
-        "GOOGL": 292.1655,
-        "KO": 93.96,
-        "BAC": 47.195
+        "AAPL": 344.03,
+        "AXP": 306.3618,
+        "GOOGL": 289.075,
+        "KO": 94.745,
+        "BAC": 47.125
       },
       "targets": {
         "AAPL": 30.67,
@@ -468,38 +468,45 @@
         {
           "date": "2026-12-24",
           "value": 978.6
+        },
+        {
+          "date": "2026-12-28",
+          "value": 977.63
         }
       ]
     },
     "congress": {
-      "cash": 0.54,
+      "cash": 1.99,
       "positions": {
-        "META": 0.2795917831664936,
+        "META": 0.2221531433749126,
         "NFLX": 3.1823098319674417,
         "AMD": 0.4238682935019752,
-        "COST": 0.19760772205276933,
-        "GOOGL": 0.7107561493773529
+        "GOOGL": 0.7107561493773529,
+        "LLY": 0.06163838319210194,
+        "AAPL": 0.24082202133534866,
+        "TSLA": 0.21688487353007158
       },
       "last_px": {
         "KO": 94.84,
         "AVGO": 361.35,
         "CRM": 193.265,
-        "GOOGL": 292.1655,
-        "COST": 1050.86,
+        "GOOGL": 289.075,
+        "COST": 1053.13,
         "PG": 175.1636,
-        "TSLA": 395.95,
-        "AAPL": 340.82,
-        "META": 740.7605,
+        "TSLA": 381.9999,
+        "AAPL": 344.03,
+        "META": 729.3,
         "NVDA": 135.3302,
-        "NFLX": 65.255,
-        "AMD": 489.905
+        "NFLX": 64.625,
+        "AMD": 475.185,
+        "LLY": 1344.13
       },
       "targets": {
-        "NFLX": 20.0,
         "AMD": 20.0,
-        "COST": 20.0,
-        "GOOGL": 20.0,
-        "META": 20.0
+        "LLY": 20.0,
+        "AAPL": 20.0,
+        "TSLA": 20.0,
+        "GOOGL": 20.0
       },
       "orders": [
         {
@@ -1411,6 +1418,56 @@
           "time_in_force": "gfd",
           "date": "2026-12-24",
           "placed": false
+        },
+        {
+          "symbol": "COST",
+          "side": "sell",
+          "dollar_amount": "208.11",
+          "price": 1053.13,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-28",
+          "placed": false
+        },
+        {
+          "symbol": "META",
+          "side": "sell",
+          "dollar_amount": "41.89",
+          "price": 729.3,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-28",
+          "placed": false
+        },
+        {
+          "symbol": "LLY",
+          "side": "buy",
+          "dollar_amount": "82.85",
+          "price": 1344.13,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-28",
+          "placed": false
+        },
+        {
+          "symbol": "AAPL",
+          "side": "buy",
+          "dollar_amount": "82.85",
+          "price": 344.03,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-28",
+          "placed": false
+        },
+        {
+          "symbol": "TSLA",
+          "side": "buy",
+          "dollar_amount": "82.85",
+          "price": 381.9999,
+          "type": "market",
+          "time_in_force": "gfd",
+          "date": "2026-12-28",
+          "placed": false
         }
       ],
       "marks": [
@@ -1525,6 +1582,10 @@
         {
           "date": "2026-12-24",
           "value": 1038.28
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1025.09
         }
       ]
     },
@@ -1534,7 +1595,7 @@
         "SPY": 1.3567595027736614
       },
       "last_px": {
-        "SPY": 739.92
+        "SPY": 737.44
       },
       "targets": {
         "SPY": 100.0
@@ -1693,6 +1754,10 @@
         {
           "date": "2026-12-24",
           "value": 1003.89
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1000.53
         }
       ]
     }
@@ -2115,6 +2180,23 @@
         "NFLX": 65.255,
         "SPY": 739.92,
         "TSLA": 395.95
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "prices": {
+        "AAPL": 344.03,
+        "AMD": 475.185,
+        "AXP": 306.3618,
+        "BAC": 47.125,
+        "COST": 1053.13,
+        "GOOGL": 289.075,
+        "KO": 94.745,
+        "LLY": 1344.13,
+        "META": 729.3,
+        "NFLX": 64.625,
+        "SPY": 737.44,
+        "TSLA": 381.9999
       }
     }
   ]
